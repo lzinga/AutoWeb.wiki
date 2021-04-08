@@ -1,4 +1,3 @@
-# Usage
 All usages will be using the [msedgedriver](https://www.nuget.org/packages/Selenium.WebDriver.MSEdgeDriver) unless otherwise specified.
 
 ## Basic
