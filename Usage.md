@@ -1,4 +1,4 @@
-All usages will be using the [msedgedriver](https://www.nuget.org/packages/Selenium.WebDriver.MSEdgeDriver) unless otherwise specified.
+All usages will be using the [Microsoft Edge Web Driver](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/) unless otherwise specified.
 
 ## Basic
 Creating a new page collection is the entry point for all things AutoWeb. The code below will create a new page collection in which you can add pages or manage the browser driver directly.
