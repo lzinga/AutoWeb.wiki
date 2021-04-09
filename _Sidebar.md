@@ -1,9 +1,9 @@
 - [Dashboard](./Home.md)
 - Objects
-  - [PageCollection](./Objects/PageCollection.md)
-  - [PageCollectionOptions](./Objects/PageCollectionOptions.md)
-  - [IBrowser](./Objects/IBrowser.md)
-  - [BrowserOptions](./Objects/BrowserOptions.md)
+  - [PageCollection](./PageCollection.md)
+  - [PageCollectionOptions](./PageCollectionOptions.md)
+  - [IBrowser](./IBrowser.md)
+  - [BrowserOptions](./BrowserOptions.md)
 - Page
   - Properties
   - Execute Method
