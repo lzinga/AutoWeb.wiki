@@ -20,7 +20,7 @@
   - InvalidPageValidationException
   - WaitForElementException
 - Browsers
-  - Edge
-  - Chrome
+  - [Edge](./Edge.md)
+  - [Chrome](./Chrome.md)
   - Firefox
 
