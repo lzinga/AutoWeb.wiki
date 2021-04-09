@@ -1,9 +1,9 @@
-- [Dashboard](./Home.md)
+- [Dashboard](./Home)
 - Objects
-  - [PageCollection](./PageCollection.md)
-  - [PageCollectionOptions](./PageCollectionOptions.md)
-  - [IBrowser](./IBrowser.md)
-  - [BrowserOptions](./BrowserOptions.md)
+  - [PageCollection](./PageCollection)
+  - [PageCollectionOptions](./PageCollectionOptions)
+  - [IBrowser](./IBrowser)
+  - [BrowserOptions](./BrowserOptions)
 - Page
   - Properties
   - Execute Method
@@ -20,7 +20,7 @@
   - InvalidPageValidationException
   - WaitForElementException
 - Browsers
-  - [Edge](./Edge.md)
-  - [Chrome](./Chrome.md)
+  - [Edge](./Edge)
+  - [Chrome](./Chrome)
   - Firefox
 
