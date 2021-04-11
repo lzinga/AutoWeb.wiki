@@ -2,15 +2,15 @@
 - Objects
   - [PageCollection](./PageCollection)
   - [PageCollectionOptions](./PageCollectionOptions)
-  - [IBrowser](./IBrowser)
   - [BrowserOptions](./BrowserOptions)
 - Page
+  - [Overview](./Page)
   - Properties
   - Execute Method
   - Validate Method
 - Enum
-  - Where
-  - Key
+  - [Where](./WhereEnum)
+  - [Key](./KeyEnum)
 - Attributes
   - Page
   - FindWhere
