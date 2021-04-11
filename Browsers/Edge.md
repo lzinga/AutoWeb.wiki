@@ -2,7 +2,7 @@
 | --- | --- |
 | Namespace | AutoWeb.Browsers.EdgeBrowser |
 | Manual Download | [Microsoft Edge Web Driver](https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/) |
-| Nuget | [Selenium.Chrome.WebDriver](https://www.nuget.org/packages/Selenium.Chrome.WebDriver) |
+| Nuget | [Selenium.WebDriver.MSEdgeDriver](https://www.nuget.org/packages/Selenium.WebDriver.MSEdgeDriver) |
 
 ## Information
 
